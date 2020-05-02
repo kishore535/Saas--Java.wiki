@@ -1,0 +1,1 @@
+### Screenshots and explanation of frontend (like upload image buttons)

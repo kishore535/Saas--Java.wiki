@@ -1,6 +1,6 @@
 # STATUS OF APPLICATION :
 ***
-* ### The application is successfully implemented and it is in perfect working condition.
+* ### The application is successfully implemented and it is in fully working condition.
 
 # ISSUES  :
 ***
